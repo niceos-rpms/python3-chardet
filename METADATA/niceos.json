@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:chardet:chardet:*:*:*:*:*:*:*:*",
+      "reason": "github chardet/chardet"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-chardet:python3-chardet:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools",
+      "python3-xml"
+    ],
+    "Requires": [
+      "python3",
+      "python3-setuptools"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/chardet@5.2.0",
+    "purl_rpm": "pkg:rpm/python3-chardet@5.2.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "chardet",
+      "version": "5.2.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4dd7243e4b515f966e0e0c90150f21ad749849b8e4267f255eb9f24ef882eccb",
+  "metadata_format": 2,
+  "package_dir": "python3-chardet",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-chardet.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "5.2.0.tar.gz",
+        "gost12": "0bab2eb19121f594cbbb72df4e8f73974b2a3498594a9a69323a94ffa52d51b4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "5.2.0.tar.gz",
+        "remote_url": "https://github.com/chardet/chardet/archive/refs/tags/5.2.0.tar.gz",
+        "sha256": "07249fb7bdf1fc669e2fb0eba58afe18fe6c5e3187ee806f22969f0e809a32dd",
+        "size": 2067352,
+        "token": "https://github.com/chardet/chardet/archive/refs/tags/5.2.0.tar.gz",
+        "wanted": "5.2.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.2.0-1",
+    "gost12": "9f2ed55861babd2d37f2ad93cc3a0fa528305a294c0851f8870e30d739c76258",
+    "license": "LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND CC-BY-SA-2.5",
+    "name_tag": "python3-chardet",
+    "preprocessed_sha256": "59d9ea514b2d9b6e1c3940dcdc4707e57a797be049fb9147a38bb526ece0a900",
+    "release": "1",
+    "sha256": "3558cae3bae75dcdc09655abb24877feed7996cc6450670d4a736aeee8d75a51",
+    "summary": "A universal character encoding detector in Python",
+    "url": "https://pypi.org/project/chardet",
+    "version": "5.2.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "chardet/chardet"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "pypi.org"
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/chardet"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND CC-BY-SA-2.5"
+          }
+        }
+      ],
+      "name": "python3-chardet",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-chardet"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.2.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3558cae3bae75dcdc09655abb24877feed7996cc6450670d4a736aeee8d75a51"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4dd7243e4b515f966e0e0c90150f21ad749849b8e4267f255eb9f24ef882eccb"
+        }
+      ],
+      "purl": "pkg:rpm/python3-chardet@5.2.0-1",
+      "type": "library",
+      "version": "5.2.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "07249fb7bdf1fc669e2fb0eba58afe18fe6c5e3187ee806f22969f0e809a32dd"
+        }
+      ],
+      "name": "5.2.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/chardet/chardet/archive/refs/tags/5.2.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "5.2.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "chardet",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-chardet"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-chardet"
+        }
+      ],
+      "purl": "pkg:pypi/chardet@5.2.0",
+      "type": "library",
+      "version": "5.2.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/chardet"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-only AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND CC-BY-SA-2.5"
+          }
+        }
+      ],
+      "name": "python3-chardet",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-chardet"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.2.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3558cae3bae75dcdc09655abb24877feed7996cc6450670d4a736aeee8d75a51"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4dd7243e4b515f966e0e0c90150f21ad749849b8e4267f255eb9f24ef882eccb"
+        }
+      ],
+      "purl": "pkg:rpm/python3-chardet@5.2.0-1",
+      "type": "library",
+      "version": "5.2.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

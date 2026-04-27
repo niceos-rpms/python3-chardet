@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "5.2.0.tar.gz",
+      "gost12": "0bab2eb19121f594cbbb72df4e8f73974b2a3498594a9a69323a94ffa52d51b4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "5.2.0.tar.gz",
+      "remote_url": "https://github.com/chardet/chardet/archive/refs/tags/5.2.0.tar.gz",
+      "sha256": "07249fb7bdf1fc669e2fb0eba58afe18fe6c5e3187ee806f22969f0e809a32dd",
+      "size": 2067352,
+      "token": "https://github.com/chardet/chardet/archive/refs/tags/5.2.0.tar.gz",
+      "wanted": "5.2.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-chardet",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.2.0-1",
+    "name": "python3-chardet",
+    "release": "1",
+    "version": "5.2.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-chardet.spec",
+    "gost12": "9f2ed55861babd2d37f2ad93cc3a0fa528305a294c0851f8870e30d739c76258",
+    "preprocessed_sha256": "59d9ea514b2d9b6e1c3940dcdc4707e57a797be049fb9147a38bb526ece0a900",
+    "sha256": "3558cae3bae75dcdc09655abb24877feed7996cc6450670d4a736aeee8d75a51"
+  }
+}
